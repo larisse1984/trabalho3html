@@ -1,0 +1,169 @@
+.fxw{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.centralizar{
+    text-align: center;
+}
+
+.f{
+    font-size: 60px;
+}
+.ml{
+    margin-left: 100px;
+}
+
+.im1{
+    width: 35%;
+}
+.i1{
+    width: 80%;
+    height: 50%;
+    font-size: 30px;
+    margin-left: 50px;
+    background-color: darkolivegreen;
+    color: white;
+
+}
+.fl{
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: chocolate;
+}
+.i2{
+     width: 80%;
+    height: 50%;
+    font-size: 30px;
+    margin-left: 50px;
+    background-color: chartreuse;
+    color:black;
+
+}
+.gria{
+    width: 100%;
+    height: 60%;
+    
+}
+.nat{
+    margin-left: 400px;
+    
+
+}
+.f2{
+    margin-left: 20%;
+    width: 70%;
+    font-size: 30px;
+
+}
+.lalau{
+    width: 100%;
+    height: 40px;
+    margin-top:2%;
+    margin-right: 25%;
+    background-color: rgb(115, 95, 133);
+    color: black;
+    font-size: 20px;
+    
+
+}
+.m1{
+    width: 40%;
+    margin-left: 70px;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.sua{
+    width: 90%;
+    height: 400px;
+}
+.m2{
+    width: 40%;
+    margin-left: 70px;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.sei{
+    width: 90%;
+    height: 60%;
+    margin-top: 8%;
+}
+.m3{
+    width: 40%;
+    margin-left: 60px;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
+    
+}
+.sou{
+    width: 90%;
+    height: 400px;
+   margin-bottom: 8%;
+}
+.m4{
+     width: 40%;
+    margin-left: 60px;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
+}
+.zilu{
+    width: 90%;
+    height: 400px;
+   margin-bottom: 8%; 
+}
+.m5{
+    font-size: 25px;
+
+}
+.m5 input{
+    width:80%;
+    margin-top: 2%;
+    height: 40px;
+    margin-bottom: 40px;
+    margin-right: 2%;
+}
+.b1{
+    background-color: black;
+    color:white;
+    font-size: 25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.cont{
+   margin-left: 300px;
+   font-size: 40px;
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+   
+}
+.s11{
+    width: 5%;
+}
+.s22{
+    font-size: 60px;
+    color: peru;
+    margin-left: 50px;
+}
+.uai{
+    margin-bottom: 60px;
+    margin-top: 20px;
+}
+
+.lua{
+    display: flex;
+    text-align: center;
+    margin-left: 110px;
+   
+    
+}
+.ou{
+    width: 50%;
+}
+.pri{
+    font-size: 25px;
+}
+.sim{
+    width: 50%; 
+    margin-top: 90px;
+}
+
